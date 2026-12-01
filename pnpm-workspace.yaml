@@ -17,7 +17,7 @@ catalog:
   "@duckdb/node-api": 2.0.0-r.1
   # The bindings of that DuckDB, at its version: the VS Code extension loads them itself.
   "@duckdb/node-bindings": 2.0.0-r.1
-  "@uwdata/flechette": 2.7.1
+  "@uwdata/flechette": 2.8.1
   "@vitejs/plugin-react": 6.3.0
   react: 19.3.1
   react-dom: 19.3.1
