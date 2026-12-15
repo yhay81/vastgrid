@@ -17,7 +17,7 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v7
-      - uses: voidzero-dev/setup-vp@v1.22.0
+      - uses: voidzero-dev/setup-vp@v1.22.1
         with:
           node-version-file: .node-version
           cache: true
@@ -49,12 +49,12 @@ jobs:
             node: 26
     steps:
       - uses: actions/checkout@v7
-      - uses: voidzero-dev/setup-vp@v1.22.0
+      - uses: voidzero-dev/setup-vp@v1.22.1
         with:
           node-version: ${{ matrix.node }}
           cache: true
       # Collect coverage once, in place of this matrix entry's ordinary test run.
-      - uses: astral-sh/setup-uv@v10.4.0
+      - uses: astral-sh/setup-uv@v10.4.2
         if: matrix.os == 'ubuntu-latest' && matrix.node == 26
       # anywidget reads static/widget.js at import time, including in the Python engine tests.
       - run: pnpm run build
@@ -75,12 +75,12 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v7
-      - uses: voidzero-dev/setup-vp@v1.22.0
+      - uses: voidzero-dev/setup-vp@v1.22.1
         with:
           node-version-file: .node-version
           cache: true
       # The Python package and its tests; the TypeScript tests of packages/notebook run it with uv.
-      - uses: astral-sh/setup-uv@v10.4.0
+      - uses: astral-sh/setup-uv@v10.4.2
       # The grid's module that the package carries (static/widget.js).
       - run: pnpm run build
       - run: uv run --locked ruff check && uv run --frozen ruff format --check && uv run --frozen pytest
@@ -104,7 +104,7 @@ jobs:
       options: --user 1001 --ipc=host
     steps:
       - uses: actions/checkout@v7
-      - uses: voidzero-dev/setup-vp@v1.22.0
+      - uses: voidzero-dev/setup-vp@v1.22.1
         with:
           node-version-file: .node-version
           cache: true
@@ -122,7 +122,7 @@ jobs:
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v7
-      - uses: voidzero-dev/setup-vp@v1.22.0
+      - uses: voidzero-dev/setup-vp@v1.22.1
         with:
           node-version-file: .node-version
           cache: true
@@ -141,7 +141,7 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v7
-      - uses: voidzero-dev/setup-vp@v1.22.0
+      - uses: voidzero-dev/setup-vp@v1.22.1
         with:
           node-version-file: .node-version
           cache: true
@@ -156,7 +156,7 @@ jobs:
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v7
-      - uses: voidzero-dev/setup-vp@v1.22.0
+      - uses: voidzero-dev/setup-vp@v1.22.1
         with:
           node-version-file: .node-version
           cache: true
@@ -179,7 +179,7 @@ jobs:
             target: win32-x64
     steps:
       - uses: actions/checkout@v7
-      - uses: voidzero-dev/setup-vp@v1.22.0
+      - uses: voidzero-dev/setup-vp@v1.22.1
         with:
           node-version-file: .node-version
           cache: true
