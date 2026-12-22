@@ -15,9 +15,9 @@
     "vastgrid-js": "workspace:*"
   },
   "devDependencies": {
-    "@astrojs/react": "7.1.9",
-    "@astrojs/starlight": "0.43.1",
-    "astro": "7.4.12",
+    "@astrojs/react": "7.1.10",
+    "@astrojs/starlight": "0.43.3",
+    "astro": "7.5.2",
     "vite-plus": "catalog:"
   }
 }
